@@ -1,10 +1,10 @@
 # Shamail-MuftiMangera
 
-Private Arbeitskopie der Transkripte zur Vortragsreihe **„Shama'il of Imam Tirmidhi"** von Dr. Mufti Abdur-Rahman ibn Yusuf Mangera (ZamZam Academy).
+Inoffizielle Transkripte zur Vortragsreihe **„Shama'il of Imam Tirmidhi"** von Dr. Mufti Abdur-Rahman ibn Yusuf Mangera (ZamZam Academy).
 
 Playlist: https://www.youtube.com/playlist?list=PLTgDm4XwxaRLhfvntu9Ku0WlmSkkeKFHR
 
-**Nur für das eigene Studium.** Die Inhalte gehören ZamZam Academy. Dieses Repo bleibt privat und wird nicht weitergegeben.
+**Inoffizielle Transkripte zum Studium.** Die Inhalte gehören ZamZam Academy; maßgeblich sind die Original-Videos.
 
 ## Aufbau
 
